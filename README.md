@@ -1,42 +1,17 @@
-# Hi 👋, I'm Maxime
+# Maxime Jean Baptiste
 
-## 🧠 About Me
+Contrôleur programmeur stagiaire à la direction générale des Finances publiques, en scolarité à l'École nationale des finances publiques depuis octobre 2026. Développeur Python formé en apprentissage : titre RNCP de niveau 6 « Développeur concepteur logiciel » (OpenClassrooms).
 
-- 🚀 I'm a Software Engineer for a public corp in France
-- 🤝 I have experience with cinema projection software
-- 🎨 I enjoy working with data and complex Python programs, the more complex it is, the more fun i have.
+Avant l'informatique : histoire de l'art à l'université de Poitiers, puis accueil, encadrement d'équipe et régie vidéo dans l'exploitation cinématographique et le spectacle vivant (UGC, Théâtre Auditorium de Poitiers).
 
----
+## Projets à consulter en priorité
 
-## 🔭 What I’m working on
+- [EpicEvents](https://github.com/MaximeJB/EpicEvents) : CRM en ligne de commande pour une entreprise d'événementiel. Contrôle d'accès par rôle sur trois départements, authentification par jeton signé, mots de passe hachés avec Argon2, SQLAlchemy et PostgreSQL, 129 tests.
+- [Softdesk](https://github.com/MaximeJB/Softdesk) : API REST de suivi de projets avec Django REST Framework. Permissions au niveau de l'objet, consentements et âge minimum au titre du RGPD, requêtes optimisées.
+- [Python-OC-Lettings-FR](https://github.com/MaximeJB/Python-OC-Lettings-FR) : application Django fournie par OpenClassrooms, que j'ai réorganisée en applications distinctes, testée et industrialisée (GitHub Actions, image Docker, déploiement sur Render, supervision avec Sentry).
 
-- 🌱  **Python** specialist
-- Will be learning Java, C++, Rust in the future ! 
-- 🔧 Currently building **Lift**, a iOS App software that generates data on sports workout session
+Les autres dépôts publics sont des projets de mon parcours de formation (ChessTournament, AlgoInvest-Trade, LitRevu, JustStreamIt, BooktoScrape, Python_Testing) ou des projets personnels en cours.
 
----
+## En ce moment
 
-## 📫 How to reach me
-
-
-- Twitter: `@Mew7t`
-
----
-
-
-
-
-
-
-
-## 🚀 Mes projets :
-
-<p align="center">
-  <strong>♟️ <a href="https://github.com/MaximeJB/ChessTournament">ChessTournament</a></strong> — organise et gère en CLI des tournois d'échecs<br>
-  <strong>📊 <a href="https://github.com/MaximeJB/AlgoInvest-Trade">AlgoInvest‑Trade</a></strong> — programmation algorithmique (bruteforce et dynamique) sur des jeux de données pour investisseurs<br>
-  <strong>📚 <a href="https://github.com/MaximeJB/BooktoScrape">BooktoScrape</a></strong> — <code>Run_Scraper.py</code> est un scraper pour l’analyse de marché configuré sur Booktoscrape.com<br>
-  <strong>🎬 <a href="https://github.com/MaximeJB/JustStreamIt">JustStreamIt</a></strong> — interface web responsive avec API local pour découvrir et explorer une vaste collection de films, avec une vitrine attractive des titres les mieux notés par catégorie et une expérience fluide sur tous appareils
-</p>
-
---- 
-<p align="right">(<a href="#top">back to top</a>)</p>
+Java et Linux dans le cadre de ma scolarité, Rust en autodidacte.
